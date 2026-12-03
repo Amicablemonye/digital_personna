@@ -65,7 +65,7 @@
                 </div>
                 <div>
                   <div class="name">Amicable</div>
-                  <div class="handle">the unfiltered one</div>
+                  <div class="handle">the version for a few people</div>
                 </div>
               </div>
               <div class="stats">
@@ -92,13 +92,13 @@
           <div class="copy">
             <h2>Brooklyn, my first year</h2>
             <p>
-              I was young when I got to Brooklyn, so I never had a mask on. I
-              became close with four people there. One was like an older brother
+              I was young when I got to Brooklyn, so I never thought to put a mask on. I
+              became close with four people there. One felt like an older brother
               to me. He got me into the gym and soccer and basically taught me
               how to live.
             </p>
             <p>
-              When I left it hurt more than I thought it would. I haven't been
+              When I left, it hurt more than I thought it would. I haven't been
               that open with a group since.
             </p>
           </div>
@@ -117,14 +117,14 @@
           <div class="copy">
             <h2>Halifax, after one semester</h2>
             <p>
-              I didn't think I would meet anyone in Halifax. It took me a whole
-              semester to get the courage to talk to someone. We hit it off over
-              games and our favourite spots, and he took me to his.
+              I didn't think I would meet anyone in Halifax. It took a whole
+              semester before I got the courage to talk to someone. We hit it off over
+              games and our favourite places, and he took me to his favourite restaurant.
             </p>
             <p>
-              I still go there. The store closed and I still go out of my way to
+              I still go there. Even after the place closed, I go out of my way to
               the new location just to eat. Then he moved to Waterloo. We talk
-              almost every day, but he isn't here, and I haven't really been
+              almost every day, but he isn't here, and I haven't really felt like
               myself in a while.
             </p>
           </div>
@@ -145,12 +145,12 @@
             <p>
               I use Instagram, but I have never really interacted with my own
               account, and I don't have TikTok on my phone. X is too much rage
-              for me. What I actually make goes on GitHub.
+              for me. The only thing I post is code on GitHub, and that shows what I build, not who I am.
             </p>
             <p>
-              A profile feels like a cheap mask to me, so the people at Dal and
-              at work only get the friendly version. I'm fine with that.
-              Replying to my family is harder. I'm the first son and there's
+              A profile feels like a cheap mask to me, so people at Dal and
+              at work only get the friendly version, and I'm fine with that.
+              Replying to my family is harder. I'm the first son, and there's
               pressure not to slip up. My siblings think they know me, and I'm
               not sure I know myself well enough yet to answer.
             </p>
@@ -176,7 +176,10 @@
 
       <section class="collage">
         <div class="wrap">
-          <div class="intro"><h2>What I would show you in person</h2></div>
+          <div class="intro">
+            <h2>What I would show you in person</h2>
+            <p>A few photos from the life that doesn't show up on a feed.</p>
+          </div>
           <div class="collage-grid">
             <div class="ph c1">
               <img
@@ -227,23 +230,40 @@
 
     <footer>
       <div class="wrap">
-        &copy; Amicable 2026. Photos are mine. Fonts: Epilogue and Literata,
+        &copy; Amicable 2026. Photos are from my own phone and my friends'. Fonts: Epilogue and Literata,
         from Google Fonts.
       </div>
     </footer>
 
+    <audio id="backgroundMusic" preload="auto">
+      <source src="./assets/leberch-ambient-578724.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
     <script>
       (function () {
         var btn = document.getElementById("toggle"),
-          card = document.getElementById("profile");
+          card = document.getElementById("profile"),
+          audio = document.getElementById("backgroundMusic");
         var mask = card.querySelector(".mask"),
           real = card.querySelector(".real");
+
         btn.addEventListener("click", function () {
           var open = card.classList.toggle("open");
           btn.setAttribute("aria-pressed", open);
           btn.textContent = open ? "Put the mask back on" : "Take the mask off";
           mask.setAttribute("aria-hidden", open);
           real.setAttribute("aria-hidden", !open);
+
+          if (open) {
+            audio.volume = 0.5;
+            audio.play().catch(function() {
+              // Silently handle autoplay restrictions
+            });
+          } else {
+            audio.pause();
+            audio.currentTime = 0;
+          }
         });
       })();
     </script>
