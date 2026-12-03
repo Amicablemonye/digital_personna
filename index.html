@@ -69,9 +69,9 @@
                 </div>
               </div>
               <div class="stats">
-                <div><b>4</b><span>friends in Brooklyn</span></div>
-                <div><b>1</b><span>friend in Waterloo</span></div>
-                <div><b>1st</b><span>son</span></div>
+                <div><b>Brooklyn</b><span>first year</span></div>
+                <div><b>Halifax</b><span>now</span></div>
+                <div><b>Waterloo</b><span>most days</span></div>
               </div>
               <p class="bio">
                 Still working out who I am. Quiet with most people, easy with a
@@ -80,7 +80,9 @@
               <div class="grid3">
                 <i><img src="./assets/uno_win_frame_1.jpg" alt="" /></i>
                 <i><img src="./assets/soccer_endgame_frame_1.jpg" alt="" /></i>
-                <i><img src="./assets/sushi_restaurant_frame_2.jpg" alt="" /></i>
+                <i
+                  ><img src="./assets/sushi_restaurant_frame_2.jpg" alt=""
+                /></i>
               </div>
             </div>
           </div>
@@ -92,10 +94,10 @@
           <div class="copy">
             <h2>Brooklyn, my first year</h2>
             <p>
-              I was young when I got to Brooklyn, so I never thought to put a mask on. I
-              became close with four people there. One felt like an older brother
-              to me. He got me into the gym and soccer and basically taught me
-              how to live.
+              I was young when I got to Brooklyn, so I never thought to put a
+              mask on. I became close with four people there. One felt like an
+              older brother to me. He got me into the gym and soccer and
+              basically taught me how to live.
             </p>
             <p>
               When I left, it hurt more than I thought it would. I haven't been
@@ -118,14 +120,15 @@
             <h2>Halifax, after one semester</h2>
             <p>
               I didn't think I would meet anyone in Halifax. It took a whole
-              semester before I got the courage to talk to someone. We hit it off over
-              games and our favourite places, and he took me to his favourite restaurant.
+              semester before I got the courage to talk to someone. We hit it
+              off over games and our favourite places, and he took me to his
+              favourite restaurant.
             </p>
             <p>
-              I still go there. Even after the place closed, I go out of my way to
-              the new location just to eat. Then he moved to Waterloo. We talk
-              almost every day, but he isn't here, and I haven't really felt like
-              myself in a while.
+              I still go there. Even after the place closed, I go out of my way
+              to the new location just to eat. Then he moved to Waterloo. We
+              talk almost every day, but he isn't here, and I haven't really
+              felt like myself in a while.
             </p>
           </div>
           <div class="ph">
@@ -145,11 +148,12 @@
             <p>
               I use Instagram, but I have never really interacted with my own
               account, and I don't have TikTok on my phone. X is too much rage
-              for me. The only thing I post is code on GitHub, and that shows what I build, not who I am.
+              for me. The only thing I post is code on GitHub, and that shows
+              what I build, not who I am.
             </p>
             <p>
-              A profile feels like a cheap mask to me, so people at Dal and
-              at work only get the friendly version, and I'm fine with that.
+              A profile feels like a cheap mask to me, so people at Dal and at
+              work only get the friendly version, and I'm fine with that.
               Replying to my family is harder. I'm the first son, and there's
               pressure not to slip up. My siblings think they know me, and I'm
               not sure I know myself well enough yet to answer.
@@ -230,13 +234,13 @@
 
     <footer>
       <div class="wrap">
-        &copy; Amicable 2026. Photos are from my own phone and my friends'. Fonts: Epilogue and Literata,
-        from Google Fonts.
+        &copy; Amicable 2026. Photos are from my own phone and my friends'.
+        Fonts: Epilogue and Literata, from Google Fonts.
       </div>
     </footer>
 
     <audio id="backgroundMusic" preload="auto">
-      <source src="./assets/leberch-ambient-578724.mp3" type="audio/mpeg">
+      <source src="./assets/leberch-ambient-578724.mp3" type="audio/mpeg" />
       Your browser does not support the audio element.
     </audio>
 
@@ -257,9 +261,7 @@
 
           if (open) {
             audio.volume = 0.5;
-            audio.play().catch(function() {
-              // Silently handle autoplay restrictions
-            });
+            audio.play().catch(function () {});
           } else {
             audio.pause();
             audio.currentTime = 0;
