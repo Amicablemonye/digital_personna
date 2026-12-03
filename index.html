@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Amicable, online and offline</title>
+    <meta
+      name="description"
+      content="A short personal site about the self I show online and the self I keep for people I trust."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap split">
+          <div>
+            <h1 data-enter="1">Most people get the polite version of me.</h1>
+            <p class="lede" data-enter="2">
+              A page about the version of me you can find online, and the one
+              you can't. Press the button.
+            </p>
+            <button
+              class="btn"
+              id="toggle"
+              aria-pressed="false"
+              aria-controls="profile"
+              data-enter="3"
+            >
+              Take the mask off
+            </button>
+          </div>
+          <div class="profile" id="profile" data-enter="2">
+            <div class="layer mask" aria-hidden="false">
+              <div class="who">
+                <div class="avatar"></div>
+                <div>
+                  <div class="name">Amicable</div>
+                  <div class="handle">@amicable</div>
+                </div>
+              </div>
+              <div class="stats">
+                <div><b>0</b><span>posts</span></div>
+                <div><b>few</b><span>followers</span></div>
+                <div><b>0</b><span>replies</span></div>
+              </div>
+              <p class="bio">
+                Computer science student in Halifax. Friendly, busy, nothing to
+                add.
+              </p>
+              <div class="grid3"><i></i><i></i><i></i></div>
+            </div>
+            <div class="layer real" aria-hidden="true">
+              <div class="who">
+                <div class="avatar">
+                  <img src="./assets/avtar_frame.jpg" alt="Image of profile" />
+                </div>
+                <div>
+                  <div class="name">Amicable</div>
+                  <div class="handle">the version for a few people</div>
+                </div>
+              </div>
+              <div class="stats">
+                <div><b>4</b><span>friends in Brooklyn</span></div>
+                <div><b>1</b><span>friend in Waterloo</span></div>
+                <div><b>1st</b><span>son</span></div>
+              </div>
+              <p class="bio">
+                Still working out who I am. Quiet with most people, easy with a
+                few, slow to answer messages.
+              </p>
+              <div class="grid3">
+                <i><img src="./assets/uno_win_frame_1.jpg" alt="" /></i>
+                <i><img src="./assets/soccer_endgame_frame_1.jpg" alt="" /></i>
+                <i><img src="./assets/sushi_restaurant_frame_2.jpg" alt="" /></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="story">
+        <div class="wrap split">
+          <div class="copy">
+            <h2>Brooklyn, my first year</h2>
+            <p>
+              I was young when I got to Brooklyn, so I never thought to put a mask on. I
+              became close with four people there. One felt like an older brother
+              to me. He got me into the gym and soccer and basically taught me
+              how to live.
+            </p>
+            <p>
+              When I left, it hurt more than I thought it would. I haven't been
+              that open with a group since.
+            </p>
+          </div>
+          <div class="ph">
+            <img
+              src="./assets/single_frame_picture.jpg"
+              alt="A photo from my first year in Brooklyn"
+              onerror="this.remove()"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="story flip deep">
+        <div class="wrap split">
+          <div class="copy">
+            <h2>Halifax, after one semester</h2>
+            <p>
+              I didn't think I would meet anyone in Halifax. It took a whole
+              semester before I got the courage to talk to someone. We hit it off over
+              games and our favourite places, and he took me to his favourite restaurant.
+            </p>
+            <p>
+              I still go there. Even after the place closed, I go out of my way to
+              the new location just to eat. Then he moved to Waterloo. We talk
+              almost every day, but he isn't here, and I haven't really felt like
+              myself in a while.
+            </p>
+          </div>
+          <div class="ph">
+            <img
+              src="./assets/birthday_ending_single_frame_1.jpg"
+              alt="A photo from Halifax"
+              onerror="this.remove()"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="story">
+        <div class="wrap split">
+          <div class="copy">
+            <h2>What I have online</h2>
+            <p>
+              I use Instagram, but I have never really interacted with my own
+              account, and I don't have TikTok on my phone. X is too much rage
+              for me. The only thing I post is code on GitHub, and that shows what I build, not who I am.
+            </p>
+            <p>
+              A profile feels like a cheap mask to me, so people at Dal and
+              at work only get the friendly version, and I'm fine with that.
+              Replying to my family is harder. I'm the first son, and there's
+              pressure not to slip up. My siblings think they know me, and I'm
+              not sure I know myself well enough yet to answer.
+            </p>
+          </div>
+          <div class="inbox">
+            <div class="row">
+              <b>Waterloo</b
+              ><span>Talked today. We talk almost every day.</span>
+            </div>
+            <div class="row">
+              <b>Home</b
+              ><span
+                >Started a reply<span class="typing" aria-hidden="true"
+                  ><i></i><i></i><i></i></span
+              ></span>
+            </div>
+            <div class="row">
+              <b>Instagram</b><span>Nothing posted. Nothing to read.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="collage">
+        <div class="wrap">
+          <div class="intro">
+            <h2>What I would show you in person</h2>
+            <p>A few photos from the life that doesn't show up on a feed.</p>
+          </div>
+          <div class="collage-grid">
+            <div class="ph c1">
+              <img
+                src="./assets/beach_visit_frame_1.jpg"
+                alt="Collage photo 1"
+                onerror="this.remove()"
+              />
+            </div>
+            <div class="ph c2">
+              <img
+                src="./assets/uno_win_frame_1.jpg"
+                alt="Collage photo 2"
+                onerror="this.remove()"
+              />
+            </div>
+            <div class="ph c3">
+              <img
+                src="./assets/soccer_endgame_frame_1.jpg"
+                alt="Collage photo 3"
+                onerror="this.remove()"
+              />
+            </div>
+            <div class="ph c4">
+              <img
+                src="./assets/end_of_semester_frame_1.jpg"
+                alt="Collage photo 4"
+                onerror="this.remove()"
+              />
+            </div>
+            <div class="ph c5">
+              <img
+                src="./assets/sushi_restaurant_frame_2.jpg"
+                alt="Collage photo 5"
+                onerror="this.remove()"
+              />
+            </div>
+            <div class="ph c6">
+              <img
+                src="./assets/poole_lake_single_frame_1.jpg"
+                alt="Collage photo 6"
+                onerror="this.remove()"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        &copy; Amicable 2026. Photos are from my own phone and my friends'. Fonts: Epilogue and Literata,
+        from Google Fonts.
+      </div>
+    </footer>
+
+    <audio id="backgroundMusic" preload="auto">
+      <source src="./assets/leberch-ambient-578724.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <script>
+      (function () {
+        var btn = document.getElementById("toggle"),
+          card = document.getElementById("profile"),
+          audio = document.getElementById("backgroundMusic");
+        var mask = card.querySelector(".mask"),
+          real = card.querySelector(".real");
+
+        btn.addEventListener("click", function () {
+          var open = card.classList.toggle("open");
+          btn.setAttribute("aria-pressed", open);
+          btn.textContent = open ? "Put the mask back on" : "Take the mask off";
+          mask.setAttribute("aria-hidden", open);
+          real.setAttribute("aria-hidden", !open);
+
+          if (open) {
+            audio.volume = 0.5;
+            audio.play().catch(function() {
+              // Silently handle autoplay restrictions
+            });
+          } else {
+            audio.pause();
+            audio.currentTime = 0;
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
